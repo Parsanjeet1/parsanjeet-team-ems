@@ -1,0 +1,14 @@
+# Block direct browser access to raw data files
+<Files "ems_store.json">
+  Order allow,deny
+  Deny from all
+</Files>
+# Never serve the AI key config or rate bucket to browsers
+<Files "ai_config.php">
+  Order allow,deny
+  Deny from all
+</Files>
+<Files "ai_rate.json">
+  Order allow,deny
+  Deny from all
+</Files>
